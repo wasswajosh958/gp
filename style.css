@@ -1,0 +1,27 @@
+<style> 
+ p { color: green; } 
+ h1{color: yellow;}
+ #p {
+ color:blue;
+ font-style: italic;
+ font-weight: bold;
+ }
+ h2{color: yellow;}
+  font-style: underline;
+  font-style: italic;
+ font-weight: bold;
+ 
+ .Joshua{
+ color: pink;
+ font-weight: bold;
+ }
+ body{
+background-color: pink;
+}
+ h1 { color: #0000FF; } /* Blue */
+ p {color: #FF5733; } /* Orange shade */
+p { color: hsl(200, 100%, 50%); }  /* Bright blue */
+ div { border: 2px solid blue;}
+ div { background: linear-gradient(to right, red, yellow);}
+
+</style>
